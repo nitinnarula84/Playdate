@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Play Date · Children’s Art Studio & Camps in Burlington, ON</title>
+<meta name="description" content="A warm, welcoming art studio in Burlington where kids explore creativity through art, craft and play. Summer camps, monthly art camps and after-school care.">
+<meta name="theme-color" content="#FAF1E6">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+<meta property="og:title" content="Play Date · Children’s Art Studio & Camps in Burlington, ON">
+<meta property="og:description" content="A warm, welcoming art studio in Burlington where kids explore creativity through art, craft and play. Summer camps, monthly art camps and after-school care.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div style="font-family: 'Nunito', sans-serif; color: #463730; background: #FAF1E6; overflow-x: clip; min-height: 100vh; position: relative;">
+
+  <!-- paint-gradient scroll progress brush -->
+  <div style="position: fixed; top: 0; left: 0; right: 0; height: 5px; z-index: 90; pointer-events: none;">
+    <div id="scroll-progress" style="height: 100%; width: 0%; background: linear-gradient(90deg, #C95D38, #DFA32F 38%, #C97B6E 68%, #56897F); border-radius: 0 99px 99px 0; box-shadow: 0 1px 6px rgba(201,93,56,.4);"></div>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header data-screen-label="Header" style="position: sticky; top: 0; z-index: 60; background: rgba(250,241,230,.82); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-bottom: 1px solid rgba(70,55,48,.1);">
+    <div style="max-width: 1180px; margin: 0 auto; padding: 12px 32px; display: flex; align-items: center; gap: 28px;">
+      <a href="#home" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #463730;">
+        <img src="assets/logo.svg" alt="Play Date logo" style="width: 50px; height: 50px; object-fit: contain; transform: translateY(-2px);">
+        <span style="font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 22px; letter-spacing: .2px; color: #463730;">Play Date</span>
+      </a>
+      <nav style="display: flex; align-items: center; gap: 2px; margin-left: auto;">
+        <a href="#playdates" style="font-weight: 800; font-size: 15px; color: #6B564A; text-decoration: none; padding: 8px 14px; border-radius: 999px; transition: all .3s cubic-bezier(.22,1,.36,1);" style-hover="background: rgba(223,163,47,.16); color: #463730; transform: translateY(-1px);">PlayDates</a>
+        <a href="#summer-camp" style="font-weight: 800; font-size: 15px; color: #6B564A; text-decoration: none; padding: 8px 14px; border-radius: 999px; transition: all .3s cubic-bezier(.22,1,.36,1);" style-hover="background: rgba(201,93,56,.14); color: #C95D38; transform: translateY(-1px);">Summer Camp</a>
+        <a href="#after-school" style="font-weight: 800; font-size: 15px; color: #6B564A; text-decoration: none; padding: 8px 14px; border-radius: 999px; transition: all .3s cubic-bezier(.22,1,.36,1);" style-hover="background: rgba(86,137,127,.15); color: #43756C; transform: translateY(-1px);">After School</a>
+        <a href="heart.html" style="font-weight: 800; font-size: 15px; color: #6B564A; text-decoration: none; padding: 8px 14px; border-radius: 999px; transition: all .3s cubic-bezier(.22,1,.36,1);" style-hover="background: rgba(201,123,110,.16); color: #B05F51; transform: translateY(-1px);">Heart behind the Art</a>
+        <a href="#contact" style="font-weight: 800; font-size: 15px; color: #6B564A; text-decoration: none; padding: 8px 14px; border-radius: 999px; transition: all .3s cubic-bezier(.22,1,.36,1);" style-hover="background: rgba(70,55,48,.08); transform: translateY(-1px);">Contact</a>
+      </nav>
+      <a href="#contact" data-action="pick-summer" style="font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 15px; color: #FAF1E6; background: #C95D38; text-decoration: none; padding: 10px 20px 11px; border-radius: 999px; box-shadow: 0 6px 16px rgba(201,93,56,.35); transition: all .3s cubic-bezier(.22,1,.36,1); white-space: nowrap;" style-hover="transform: translateY(-2px) scale(1.02); box-shadow: 0 12px 24px rgba(201,93,56,.45); background: #D96A44;" style-active="transform: translateY(1px) scale(.99); box-shadow: 0 3px 8px rgba(201,93,56,.35);">Register for Summer Camp</a>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section id="home" data-hero data-screen-label="Hero" style="position: relative; scroll-margin-top: 90px; overflow: clip;">
+    <div style="position: absolute; top: -120px; left: -140px; width: 560px; height: 560px; border-radius: 47% 53% 58% 42% / 52% 44% 56% 48%; background: radial-gradient(circle at 40% 40%, rgba(223,163,47,.22), rgba(223,163,47,0) 70%); filter: blur(8px); animation: blobDrift 12s ease-in-out infinite; pointer-events: none;"></div>
+    <div style="position: absolute; top: 60px; right: -180px; width: 620px; height: 620px; border-radius: 55% 45% 42% 58% / 46% 56% 44% 54%; background: radial-gradient(circle at 55% 45%, rgba(201,123,110,.2), rgba(201,123,110,0) 70%); filter: blur(8px); animation: blobDrift2 14s ease-in-out infinite; pointer-events: none;"></div>
+    <div style="position: absolute; bottom: -200px; left: 30%; width: 520px; height: 520px; border-radius: 50% 50% 44% 56% / 56% 44% 56% 44%; background: radial-gradient(circle at 50% 50%, rgba(86,137,127,.16), rgba(86,137,127,0) 70%); filter: blur(8px); animation: blobDrift 16s ease-in-out infinite; pointer-events: none;"></div>
+
+    <canvas id="paint-canvas" style="position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 4;"></canvas>
+
+    <div style="max-width: 1180px; margin: 0 auto; padding: 72px 32px 96px; display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; position: relative; z-index: 2;">
+
+      <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 26px;">
+        <div style="animation: popRise .8s cubic-bezier(.22,1,.36,1) .05s both; display: inline-flex; align-items: center; gap: 12px; background: rgba(255,255,255,.7); border: 1px solid rgba(70,55,48,.12); border-radius: 999px; padding: 8px 18px; font-weight: 800; font-size: 13.5px; letter-spacing: .6px; color: #6B564A; backdrop-filter: blur(4px);">
+          <span style="display: inline-flex; gap: 5px;">
+            <span style="width: 10px; height: 10px; background: #C95D38; border-radius: 60% 40% 55% 45% / 50% 60% 40% 50%; display: inline-block;"></span>
+            <span style="width: 10px; height: 10px; background: #DFA32F; border-radius: 45% 55% 40% 60% / 60% 45% 55% 40%; display: inline-block;"></span>
+            <span style="width: 10px; height: 10px; background: #56897F; border-radius: 55% 45% 60% 40% / 45% 55% 45% 55%; display: inline-block;"></span>
+            <span style="width: 10px; height: 10px; background: #C97B6E; border-radius: 40% 60% 50% 50% / 55% 40% 60% 45%; display: inline-block;"></span>
+          </span>
+          ART · CRAFT · CREATIVITY, BURLINGTON, ON
+        </div>
+
+        <h1 style="font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: clamp(44px, 4.6vw, 64px); line-height: 1.06; margin: 0; color: #463730; text-wrap: balance;">
+          <span style="display: inline-block; animation: popRise .7s cubic-bezier(.22,1,.36,1) .12s both;">Making</span>
+          <span style="position: relative; display: inline-block; color: #C95D38; animation: popRise .7s cubic-bezier(.22,1,.36,1) .2s both;">memories<svg viewBox="0 0 220 26" aria-hidden="true" style="position: absolute; left: -2%; bottom: -14px; width: 104%; height: 26px; overflow: visible;"><path d="M4 16 C 40 6, 70 24, 108 14 S 180 6, 216 14" fill="none" stroke="#DFA32F" stroke-width="7" stroke-linecap="round" pathLength="1" style="stroke-dasharray: 1; stroke-dashoffset: 1; animation: drawIn .9s ease 1.05s both;"></path></svg></span>
+          <span style="display: inline-block; animation: popRise .7s cubic-bezier(.22,1,.36,1) .28s both;">through</span>
+          <span style="display: inline-block; animation: popRise .7s cubic-bezier(.22,1,.36,1) .34s both;">art,</span>
+          <span style="display: inline-block; animation: popRise .7s cubic-bezier(.22,1,.36,1) .42s both;">one</span>
+          <span style="display: inline-block; animation: popRise .7s cubic-bezier(.22,1,.36,1) .48s both;">play</span>
+          <span style="display: inline-block; animation: popRise .7s cubic-bezier(.22,1,.36,1) .54s both;">date</span>
+          <span style="display: inline-block; animation: popRise .7s cubic-bezier(.22,1,.36,1) .6s both;">at</span>
+          <span style="display: inline-block; animation: popRise .7s cubic-bezier(.22,1,.36,1) .66s both;">a</span>
+          <span style="display: inline-block; animation: popRise .7s cubic-bezier(.22,1,.36,1) .72s both;">time</span>
+        </h1>
+
+        <p style="animation: popRise .8s cubic-bezier(.22,1,.36,1) .5s both; margin: 0; font-size: 19px; line-height: 1.68; color: #6B564A; max-width: 54ch; text-wrap: pretty;">
+          Play Date is a warm, welcoming studio where creativity flows freely. Through art, craft and painting, kids explore, imagine and express themselves, no pressure of perfection, just pure joy in the process.
+        </p>
+
+        <div style="animation: popRise .8s cubic-bezier(.22,1,.36,1) .62s both; display: flex; align-items: center; gap: 16px; flex-wrap: wrap;">
+          <a href="#summer-camp" style="font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 18px; color: #FAF1E6; background: #C95D38; text-decoration: none; padding: 14px 30px 15px; border-radius: 999px; box-shadow: 0 10px 24px rgba(201,93,56,.35); transition: all .35s cubic-bezier(.22,1,.36,1);" style-hover="transform: translateY(-3px) scale(1.02); box-shadow: 0 16px 32px rgba(201,93,56,.45); background: #D96A44;" style-active="transform: translateY(1px) scale(.99);">Explore Summer Camp</a>
+          <a href="#playdates" style="font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 18px; color: #463730; background: rgba(255,255,255,.75); text-decoration: none; padding: 14px 30px 15px; border-radius: 999px; border: 1.5px solid rgba(70,55,48,.2); transition: all .35s cubic-bezier(.22,1,.36,1); backdrop-filter: blur(4px);" style-hover="transform: translateY(-3px); background: #FFFFFF; border-color: rgba(70,55,48,.35); box-shadow: 0 12px 24px rgba(70,55,48,.14);" style-active="transform: translateY(1px);">See all PlayDates</a>
+        </div>
+
+        <div style="animation: popRise .8s cubic-bezier(.22,1,.36,1) .74s both; display: flex; gap: 10px; flex-wrap: wrap;">
+          <span style="display: inline-flex; align-items: center; gap: 8px; font-weight: 800; font-size: 14px; color: #6B564A; background: rgba(255,255,255,.65); border: 1px solid rgba(70,55,48,.12); border-radius: 999px; padding: 7px 15px;"><span style="width: 9px; height: 9px; background: #C95D38; border-radius: 60% 40% 55% 45% / 50% 60% 40% 50%;"></span>No pressure, just joy</span>
+          <span style="display: inline-flex; align-items: center; gap: 8px; font-weight: 800; font-size: 14px; color: #6B564A; background: rgba(255,255,255,.65); border: 1px solid rgba(70,55,48,.12); border-radius: 999px; padding: 7px 15px;"><span style="width: 9px; height: 9px; background: #56897F; border-radius: 45% 55% 40% 60% / 60% 45% 55% 40%;"></span>All ages welcome</span>
+          <span style="display: inline-flex; align-items: center; gap: 8px; font-weight: 800; font-size: 14px; color: #6B564A; background: rgba(255,255,255,.65); border: 1px solid rgba(70,55,48,.12); border-radius: 999px; padding: 7px 15px;"><span style="width: 9px; height: 9px; background: #DFA32F; border-radius: 55% 45% 60% 40% / 45% 55% 45% 55%;"></span>New theme every month</span>
+        </div>
+      </div>
+
+      <!-- Hero art -->
+      <div style="position: relative; min-height: 460px; animation: popRise 1s cubic-bezier(.22,1,.36,1) .35s both;">
+        <div data-depth="14" style="position: absolute; inset: 0; display: grid; place-items: center;">
+          <div style="position: absolute; width: 430px; height: 430px; border-radius: 46% 54% 52% 48% / 54% 46% 54% 46%; background: radial-gradient(circle at 45% 42%, rgba(223,163,47,.3), rgba(201,123,110,.14) 58%, rgba(223,163,47,0) 75%);"></div>
+          <div style="animation: bob 5.5s ease-in-out infinite;">
+            <img src="assets/logo.svg" alt="Play Date, little yellow art house" style="width: 400px; height: 400px; object-fit: contain; filter: drop-shadow(0 18px 24px rgba(70,55,48,.18));">
+          </div>
+        </div>
+        <div data-depth="34" style="position: absolute; top: 26px; left: 4px;">
+          <svg width="54" height="54" viewBox="0 0 54 54" style="animation: bobAlt 4.2s ease-in-out infinite;"><circle cx="27" cy="27" r="9" fill="#C95D38"></circle><circle cx="44" cy="20" r="4.5" fill="#C95D38" opacity=".65"></circle><circle cx="14" cy="13" r="3.5" fill="#C95D38" opacity=".5"></circle><circle cx="40" cy="42" r="3" fill="#C95D38" opacity=".45"></circle></svg>
+        </div>
+        <div data-depth="46" style="position: absolute; top: 8px; right: 48px;">
+          <svg width="48" height="48" viewBox="0 0 48 48" style="animation: spinSlow 16s linear infinite;"><path d="M24 4 L28 19 L43 24 L28 29 L24 44 L20 29 L5 24 L20 19 Z" fill="#DFA32F"></path></svg>
+        </div>
+        <div data-depth="26" style="position: absolute; bottom: 64px; right: 6px;">
+          <svg width="64" height="34" viewBox="0 0 64 34" style="animation: bob 6s ease-in-out infinite;"><path d="M4 26 C 14 6, 22 30, 32 12 S 52 22, 60 8" fill="none" stroke="#56897F" stroke-width="5" stroke-linecap="round"></path></svg>
+        </div>
+        <div data-depth="40" style="position: absolute; bottom: 30px; left: 44px;">
+          <svg width="38" height="38" viewBox="0 0 38 38" style="animation: bobAlt 5s ease-in-out infinite;"><path d="M19 3 L22 14 L33 17 L22 20 L19 31 L16 20 L5 17 L16 14 Z" fill="#C97B6E" opacity=".85"></path></svg>
+        </div>
+        <div data-depth="20" style="position: absolute; top: 150px; right: 0px;">
+          <svg width="30" height="30" viewBox="0 0 30 30" style="animation: bob 3.6s ease-in-out infinite;"><circle cx="15" cy="15" r="8" fill="none" stroke="#DFA32F" stroke-width="5" opacity=".8"></circle></svg>
+        </div>
+        <span style="position: absolute; bottom: -6px; right: 30%; font-family: 'Caveat', cursive; font-weight: 600; font-size: 22px; color: #B05F51; transform: rotate(-4deg); white-space: nowrap;">where little artists feel at home ♡</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE RIBBON ============ -->
+  <div data-screen-label="Summer ribbon" style="background: linear-gradient(90deg, #C95D38, #C97B6E 55%, #C95D38); transform: rotate(-1.1deg) scale(1.02); margin: 8px 0 0; position: relative; z-index: 5; overflow: hidden; box-shadow: 0 8px 24px rgba(201,93,56,.25);">
+    <div style="display: flex; width: max-content; animation: marquee 26s linear infinite;">
+      <div style="display: flex; align-items: center; gap: 36px; padding: 13px 18px; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 17px; color: #FAF1E6; white-space: nowrap;">
+        <span>SUMMER CAMP 2026 IS OPEN</span><span style="opacity: .6;">✦</span><span>Batch 1 · July 6–11</span><span style="opacity: .6;">✦</span><span>Batch 2 · July 20–25</span><span style="opacity: .6;">✦</span><span>Half-day from $99</span><span style="opacity: .6;">✦</span><span>Full-day $149</span><span style="opacity: .6;">✦</span><span>Limited spots</span><span style="opacity: .6;">✦</span>
+        <span>SUMMER CAMP 2026 IS OPEN</span><span style="opacity: .6;">✦</span><span>Batch 1 · July 6–11</span><span style="opacity: .6;">✦</span><span>Batch 2 · July 20–25</span><span style="opacity: .6;">✦</span><span>Half-day from $99</span><span style="opacity: .6;">✦</span><span>Full-day $149</span><span style="opacity: .6;">✦</span><span>Limited spots</span><span style="opacity: .6;">✦</span>
+      </div>
+      <div style="display: flex; align-items: center; gap: 36px; padding: 13px 18px; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 17px; color: #FAF1E6; white-space: nowrap;">
+        <span>SUMMER CAMP 2026 IS OPEN</span><span style="opacity: .6;">✦</span><span>Batch 1 · July 6–11</span><span style="opacity: .6;">✦</span><span>Batch 2 · July 20–25</span><span style="opacity: .6;">✦</span><span>Half-day from $99</span><span style="opacity: .6;">✦</span><span>Full-day $149</span><span style="opacity: .6;">✦</span><span>Limited spots</span><span style="opacity: .6;">✦</span>
+        <span>SUMMER CAMP 2026 IS OPEN</span><span style="opacity: .6;">✦</span><span>Batch 1 · July 6–11</span><span style="opacity: .6;">✦</span><span>Batch 2 · July 20–25</span><span style="opacity: .6;">✦</span><span>Half-day from $99</span><span style="opacity: .6;">✦</span><span>Full-day $149</span><span style="opacity: .6;">✦</span><span>Limited spots</span><span style="opacity: .6;">✦</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ PLAYDATES OVERVIEW ============ -->
+  <section id="playdates" data-screen-label="PlayDates overview" style="scroll-margin-top: 90px; padding: 110px 0 90px; position: relative; overflow: clip;">
+    <div style="position: absolute; top: 40px; right: -160px; width: 480px; height: 480px; border-radius: 52% 48% 45% 55% / 48% 54% 46% 52%; background: radial-gradient(circle at 50% 50%, rgba(223,163,47,.14), rgba(223,163,47,0) 70%); filter: blur(8px); pointer-events: none;"></div>
+    <div style="max-width: 1180px; margin: 0 auto; padding: 0 32px; position: relative;">
+      <div data-reveal="up" style="opacity: 0; display: flex; flex-direction: column; align-items: center; gap: 16px; text-align: center; margin-bottom: 58px;">
+        <span style="font-family: 'Caveat', cursive; font-weight: 600; font-size: 26px; color: #B05F51; transform: rotate(-1.5deg);">pick your playdate</span>
+        <h2 style="font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: clamp(34px, 3.4vw, 46px); margin: 0; color: #463730;">Three ways to get messy with us</h2>
+        <span style="display: inline-flex; gap: 9px; padding-top: 2px;">
+          <span style="width: 13px; height: 13px; background: #C95D38; border-radius: 60% 40% 55% 45% / 50% 60% 40% 50%; transform: rotate(8deg);"></span>
+          <span style="width: 13px; height: 13px; background: #DFA32F; border-radius: 45% 55% 40% 60% / 60% 45% 55% 40%; transform: rotate(-6deg);"></span>
+          <span style="width: 13px; height: 13px; background: #56897F; border-radius: 55% 45% 60% 40% / 45% 55% 45% 55%; transform: rotate(4deg);"></span>
+          <span style="width: 13px; height: 13px; background: #C97B6E; border-radius: 40% 60% 50% 50% / 55% 40% 60% 45%; transform: rotate(-8deg);"></span>
+        </span>
+        <p style="margin: 0; font-size: 18px; color: #6B564A; max-width: 56ch; line-height: 1.6;">Every session is filled with colour, laughter and meaningful moments, choose the rhythm that fits your family.</p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px;">
+
+        <a href="#art-camps" data-reveal="up" data-reveal-delay="0" style="opacity: 0; display: flex; flex-direction: column; gap: 16px; background: rgba(255,255,255,.82); border: 1px solid rgba(70,55,48,.1); border-radius: 26px; padding: 32px 30px 30px; text-decoration: none; color: #463730; box-shadow: 0 8px 24px rgba(70,55,48,.08); transition: all .45s cubic-bezier(.22,1,.36,1);" style-hover="transform: translateY(-10px) rotate(-.5deg); box-shadow: 0 24px 48px rgba(223,163,47,.28); background: #FFFFFF;">
+          <div style="width: 60px; height: 60px; border-radius: 45% 55% 48% 52% / 52% 46% 54% 48%; background: linear-gradient(135deg, rgba(223,163,47,.3), rgba(223,163,47,.12)); display: grid; place-items: center;">
+            <svg width="30" height="30" viewBox="0 0 30 30"><path d="M22 4 C 25 7, 25 9, 22 12 L 13 21 C 11 23, 8 23, 7 22 C 6 21, 7 18, 9 16 L 18 7 C 21 4, 22 4, 22 4 Z" fill="none" stroke="#B98322" stroke-width="2.4" stroke-linejoin="round"></path><path d="M7 22 C 5 24, 4 26, 3 27 C 5 27, 8 26, 9 24" fill="none" stroke="#B98322" stroke-width="2.4" stroke-linecap="round"></path></svg>
+          </div>
+          <h3 style="font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 25px; margin: 0;">Art Camps</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #6B564A;">A fresh theme every month, two sessions a week. Weekday and weekend classes where kids create, explore and take pride in their artwork.</p>
+          <span style="margin-top: auto; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 16px; color: #B98322; display: inline-flex; align-items: center; gap: 8px;">See monthly themes →</span>
+        </a>
+
+        <a href="#summer-camp" data-reveal="up" data-reveal-delay="120" style="opacity: 0; position: relative; display: flex; flex-direction: column; gap: 16px; background: linear-gradient(165deg, #FFFFFF, #F8E3D4); border: 1px solid rgba(201,93,56,.25); border-radius: 26px; padding: 32px 30px 30px; text-decoration: none; color: #463730; box-shadow: 0 14px 32px rgba(201,93,56,.18); transition: all .45s cubic-bezier(.22,1,.36,1);" style-hover="transform: translateY(-10px) rotate(.5deg); box-shadow: 0 28px 56px rgba(201,93,56,.3);">
+          <span style="position: absolute; top: -16px; right: 20px; background: #C95D38; color: #FAF1E6; font-family: 'Caveat', cursive; font-weight: 700; font-size: 19px; padding: 4px 16px 6px; border-radius: 999px; box-shadow: 0 6px 14px rgba(201,93,56,.35); animation: wiggle 2.6s ease-in-out infinite;">registering now!</span>
+          <div style="width: 60px; height: 60px; border-radius: 52% 48% 55% 45% / 46% 54% 46% 54%; background: linear-gradient(135deg, rgba(201,93,56,.28), rgba(201,123,110,.14)); display: grid; place-items: center;">
+            <svg width="30" height="30" viewBox="0 0 30 30"><circle cx="15" cy="15" r="6" fill="none" stroke="#C95D38" stroke-width="2.4"></circle><g stroke="#C95D38" stroke-width="2.4" stroke-linecap="round"><line x1="15" y1="2" x2="15" y2="6"></line><line x1="15" y1="24" x2="15" y2="28"></line><line x1="2" y1="15" x2="6" y2="15"></line><line x1="24" y1="15" x2="28" y2="15"></line><line x1="6" y1="6" x2="8.5" y2="8.5"></line><line x1="21.5" y1="21.5" x2="24" y2="24"></line><line x1="24" y1="6" x2="21.5" y2="8.5"></line><line x1="8.5" y1="21.5" x2="6" y2="24"></line></g></svg>
+          </div>
+          <h3 style="font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 25px; margin: 0;">Summer Art Camps</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #6B564A;">A whole week of hands-on creativity, painting, crafts, sensory play and recycled art. Full-day and half-day camps this July.</p>
+          <span style="margin-top: auto; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 16px; color: #C95D38; display: inline-flex; align-items: center; gap: 8px;">Dates &amp; fees →</span>
+        </a>
+
+        <a href="#after-school" data-reveal="up" data-reveal-delay="240" style="opacity: 0; display: flex; flex-direction: column; gap: 16px; background: rgba(255,255,255,.82); border: 1px solid rgba(70,55,48,.1); border-radius: 26px; padding: 32px 30px 30px; text-decoration: none; color: #463730; box-shadow: 0 8px 24px rgba(70,55,48,.08); transition: all .45s cubic-bezier(.22,1,.36,1);" style-hover="transform: translateY(-10px) rotate(-.5deg); box-shadow: 0 24px 48px rgba(86,137,127,.28); background: #FFFFFF;">
+          <div style="width: 60px; height: 60px; border-radius: 48% 52% 45% 55% / 55% 48% 52% 45%; background: linear-gradient(135deg, rgba(86,137,127,.26), rgba(86,137,127,.1)); display: grid; place-items: center;">
+            <svg width="30" height="30" viewBox="0 0 30 30"><path d="M4 14 L15 4 L26 14" fill="none" stroke="#43756C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path><path d="M7 12 L7 25 L23 25 L23 12" fill="none" stroke="#43756C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path><rect x="12.5" y="17" width="5" height="8" fill="none" stroke="#43756C" stroke-width="2.4" stroke-linejoin="round"></rect></svg>
+          </div>
+          <h3 style="font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 25px; margin: 0;">After School Program</h3>
+          <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #6B564A;">Home-based care with school pick-ups, healthy snacks and creative learning built into every afternoon. September intake open.</p>
+          <span style="margin-top: auto; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 16px; color: #43756C; display: inline-flex; align-items: center; gap: 8px;">How it works →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ART CAMPS ============ -->
+  <section id="art-camps" data-screen-label="Art Camps" style="scroll-margin-top: 90px; padding: 90px 0; position: relative; overflow: clip;">
+    <div style="position: absolute; top: 80px; left: -180px; width: 520px; height: 520px; border-radius: 47% 53% 58% 42% / 52% 44% 56% 48%; background: radial-gradient(circle at 50% 50%, rgba(223,163,47,.13), rgba(223,163,47,0) 70%); filter: blur(8px); pointer-events: none;"></div>
+    <div style="max-width: 1180px; margin: 0 auto; padding: 0 32px; display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; position: relative;">
+      <div data-reveal="left" style="opacity: 0; display: flex; flex-direction: column; gap: 20px; align-items: flex-start;">
+        <span style="font-family: 'Caveat', cursive; font-weight: 600; font-size: 26px; color: #B98322; transform: rotate(-1.5deg);">art camps, all year round</span>
+        <h2 style="font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: clamp(32px, 3.2vw, 42px); margin: 0; line-height: 1.12; color: #463730;">More than art classes, a safe space to imagine out loud</h2>
+        <p style="margin: 0; font-size: 17.5px; line-height: 1.7; color: #6B564A; text-wrap: pretty;">Each month is centred around a unique theme, with thoughtfully designed activities that inspire creativity. Children express themselves freely through colours, crafts and recycled materials, no rigid rules, no pressure.</p>
+        <p style="margin: 0; font-size: 17.5px; line-height: 1.7; color: #6B564A; text-wrap: pretty;">We guide them to talk about their creations, explore unconventional ways of drawing, and dive into sensory-based activities that make learning fun and meaningful.</p>
+        <a href="#contact" style="font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 17px; color: #FAF1E6; background: #56897F; text-decoration: none; padding: 13px 26px 14px; border-radius: 999px; box-shadow: 0 10px 22px rgba(86,137,127,.32); transition: all .35s cubic-bezier(.22,1,.36,1); margin-top: 6px;" style-hover="transform: translateY(-3px) scale(1.02); box-shadow: 0 16px 30px rgba(86,137,127,.42); background: #618F85;" style-active="transform: translateY(1px);">Ask for this month's session plan</a>
+      </div>
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 18px;">
+        <div data-reveal="up" data-reveal-delay="0" style="opacity: 0; background: rgba(255,255,255,.85); border: 1px solid rgba(70,55,48,.1); border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 8px; box-shadow: 0 6px 18px rgba(70,55,48,.06); transition: all .4s cubic-bezier(.22,1,.36,1);" style-hover="transform: translateY(-5px) rotate(-1deg); box-shadow: 0 16px 32px rgba(223,163,47,.22);">
+          <svg width="30" height="30" viewBox="0 0 30 30"><rect x="4" y="5" width="22" height="20" rx="3" fill="none" stroke="#B98322" stroke-width="2.2"></rect><line x1="4" y1="11" x2="26" y2="11" stroke="#B98322" stroke-width="2.2"></line><line x1="10" y1="3" x2="10" y2="8" stroke="#B98322" stroke-width="2.2" stroke-linecap="round"></line><line x1="20" y1="3" x2="20" y2="8" stroke="#B98322" stroke-width="2.2" stroke-linecap="round"></line><circle cx="10" cy="17" r="1.6" fill="#B98322"></circle><circle cx="15" cy="17" r="1.6" fill="#C95D38"></circle><circle cx="20" cy="17" r="1.6" fill="#56897F"></circle></svg>
+          <strong style="font-family: 'Baloo 2', sans-serif; font-size: 18px; font-weight: 700;">2 sessions / week</strong>
+          <span style="font-size: 15px; color: #6B564A; line-height: 1.5;">Weekday and weekend classes to suit your schedule</span>
+        </div>
+        <div data-reveal="up" data-reveal-delay="100" style="opacity: 0; background: rgba(255,255,255,.85); border: 1px solid rgba(70,55,48,.1); border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 8px; box-shadow: 0 6px 18px rgba(70,55,48,.06); transition: all .4s cubic-bezier(.22,1,.36,1); transform: translateY(14px);" style-hover="transform: translateY(9px) rotate(1deg); box-shadow: 0 16px 32px rgba(201,93,56,.2);">
+          <svg width="30" height="30" viewBox="0 0 30 30"><path d="M15 3 C 8 3, 3 8, 3 14.5 C 3 21, 8 26, 15 26 C 17 26, 18 25, 18 23.5 C 18 22.4, 17.3 22, 16.6 21.3 C 16 20.6, 16 19, 17.5 19 L 21 19 C 24.3 19, 27 16.3, 27 13 C 27 7.5, 21.5 3, 15 3 Z" fill="none" stroke="#C95D38" stroke-width="2.2" stroke-linejoin="round"></path><circle cx="9.5" cy="12" r="1.7" fill="#C95D38"></circle><circle cx="15" cy="9" r="1.7" fill="#B98322"></circle><circle cx="20.5" cy="12" r="1.7" fill="#56897F"></circle></svg>
+          <strong style="font-family: 'Baloo 2', sans-serif; font-size: 18px; font-weight: 700;">Monthly themes</strong>
+          <span style="font-size: 15px; color: #6B564A; line-height: 1.5;">A new world to explore with every calendar page</span>
+        </div>
+        <div data-reveal="up" data-reveal-delay="200" style="opacity: 0; background: rgba(255,255,255,.85); border: 1px solid rgba(70,55,48,.1); border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 8px; box-shadow: 0 6px 18px rgba(70,55,48,.06); transition: all .4s cubic-bezier(.22,1,.36,1);" style-hover="transform: translateY(-5px) rotate(1deg); box-shadow: 0 16px 32px rgba(86,137,127,.22);">
+          <svg width="30" height="30" viewBox="0 0 30 30"><g fill="none" stroke="#43756C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 7 L15 3 L20 7"></path><path d="M15 3 L15 13"></path><path d="M23 11 L26 17 L20.5 18.5"></path><path d="M26 17 L17.5 22"></path><path d="M7 11 L4 17 L9.5 18.5"></path><path d="M4 17 L12.5 22"></path><path d="M11 26 L19 26"></path></g></svg>
+          <strong style="font-family: 'Baloo 2', sans-serif; font-size: 18px; font-weight: 700;">Recycled art</strong>
+          <span style="font-size: 15px; color: #6B564A; line-height: 1.5;">Everyday materials turned into little masterpieces</span>
+        </div>
+        <div data-reveal="up" data-reveal-delay="300" style="opacity: 0; background: rgba(255,255,255,.85); border: 1px solid rgba(70,55,48,.1); border-radius: 22px; padding: 26px 24px; display: flex; flex-direction: column; gap: 8px; box-shadow: 0 6px 18px rgba(70,55,48,.06); transition: all .4s cubic-bezier(.22,1,.36,1); transform: translateY(14px);" style-hover="transform: translateY(9px) rotate(-1deg); box-shadow: 0 16px 32px rgba(201,123,110,.24);">
+          <svg width="30" height="30" viewBox="0 0 30 30"><g fill="none" stroke="#B05F51" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="15" r="11"></circle><path d="M15 4 C 11 9, 11 21, 15 26"></path><path d="M15 4 C 19 9, 19 21, 15 26"></path><path d="M4.5 12 L25.5 12"></path><path d="M4.5 18 L25.5 18"></path></g></svg>
+          <strong style="font-family: 'Baloo 2', sans-serif; font-size: 18px; font-weight: 700;">Sensory play</strong>
+          <span style="font-size: 15px; color: #6B564A; line-height: 1.5;">Hands-on activities that make learning stick</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SUMMER CAMP ============ -->
+  <section id="summer-camp" data-screen-label="Summer Camp" style="scroll-margin-top: 90px; padding: 100px 0; position: relative; overflow: clip;">
+    <div style="position: absolute; inset: 60px 0 40px; background: linear-gradient(180deg, rgba(244,228,211,0), rgba(244,228,211,.85) 18%, rgba(244,228,211,.85) 82%, rgba(244,228,211,0)); pointer-events: none;"></div>
+    <svg width="70" height="70" viewBox="0 0 48 48" aria-hidden="true" style="position: absolute; top: 70px; right: 8%; animation: spinSlow 20s linear infinite; opacity: .9;"><path d="M24 4 L28 19 L43 24 L28 29 L24 44 L20 29 L5 24 L20 19 Z" fill="#DFA32F"></path></svg>
+    <svg width="56" height="30" viewBox="0 0 64 34" aria-hidden="true" style="position: absolute; bottom: 90px; left: 5%; animation: bob 6s ease-in-out infinite;"><path d="M4 26 C 14 6, 22 30, 32 12 S 52 22, 60 8" fill="none" stroke="#C97B6E" stroke-width="5" stroke-linecap="round"></path></svg>
+
+    <div style="max-width: 1180px; margin: 0 auto; padding: 0 32px; position: relative;">
+      <div data-reveal="up" style="opacity: 0; display: flex; flex-direction: column; align-items: center; gap: 16px; text-align: center; margin-bottom: 56px;">
+        <span style="font-family: 'Caveat', cursive; font-weight: 600; font-size: 26px; color: #C95D38; transform: rotate(-1.5deg);">summer art camp · july 2026</span>
+        <h2 style="font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: clamp(34px, 3.4vw, 46px); margin: 0; color: #463730; text-wrap: balance;">A week of fun, imagination and gloriously messy hands</h2>
+        <span style="display: inline-flex; gap: 9px; padding-top: 2px;">
+          <span style="width: 13px; height: 13px; background: #C95D38; border-radius: 60% 40% 55% 45% / 50% 60% 40% 50%; transform: rotate(8deg);"></span>
+          <span style="width: 13px; height: 13px; background: #DFA32F; border-radius: 45% 55% 40% 60% / 60% 45% 55% 40%; transform: rotate(-6deg);"></span>
+          <span style="width: 13px; height: 13px; background: #56897F; border-radius: 55% 45% 60% 40% / 45% 55% 45% 55%; transform: rotate(4deg);"></span>
+          <span style="width: 13px; height: 13px; background: #C97B6E; border-radius: 40% 60% 50% 50% / 55% 40% 60% 45%; transform: rotate(-8deg);"></span>
+        </span>
+        <p style="margin: 0; font-size: 18px; color: #6B564A; max-width: 62ch; line-height: 1.65; text-wrap: pretty;">Painting, crafts, sensory play, recycled art projects and more, every session is designed to spark creativity, build confidence and let kids express themselves freely all week long.</p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 26px; margin-bottom: 26px;">
+        <div data-reveal="left" style="opacity: 0; background: #FFFFFF; border: 1px solid rgba(70,55,48,.1); border-radius: 26px; box-shadow: 0 14px 36px rgba(70,55,48,.1); overflow: hidden; transition: all .45s cubic-bezier(.22,1,.36,1);" style-hover="transform: translateY(-8px) rotate(-.4deg); box-shadow: 0 26px 52px rgba(223,163,47,.28);">
+          <div style="background: linear-gradient(90deg, #DFA32F, #C99027); color: #FFFDF8; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 15px; letter-spacing: 1.5px; padding: 11px 26px; display: flex; justify-content: space-between; align-items: center;">
+            <span>BATCH 1</span><span style="opacity: .85;">MON – SAT</span>
+          </div>
+          <div style="padding: 26px 26px 24px; border-bottom: 2px dashed rgba(70,55,48,.14);">
+            <span style="font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 38px; color: #463730;">July 6 – 11</span>
+          </div>
+          <div style="padding: 16px 26px 22px; font-size: 15.5px; color: #6B564A; font-weight: 600;">Six days of themed making, morning or afternoon, or stay for the full day.</div>
+        </div>
+        <div data-reveal="right" style="opacity: 0; background: #FFFFFF; border: 1px solid rgba(70,55,48,.1); border-radius: 26px; box-shadow: 0 14px 36px rgba(70,55,48,.1); overflow: hidden; transition: all .45s cubic-bezier(.22,1,.36,1);" style-hover="transform: translateY(-8px) rotate(.4deg); box-shadow: 0 26px 52px rgba(86,137,127,.28);">
+          <div style="background: linear-gradient(90deg, #56897F, #4A7A70); color: #FFFDF8; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 15px; letter-spacing: 1.5px; padding: 11px 26px; display: flex; justify-content: space-between; align-items: center;">
+            <span>BATCH 2</span><span style="opacity: .85;">MON – SAT</span>
+          </div>
+          <div style="padding: 26px 26px 24px; border-bottom: 2px dashed rgba(70,55,48,.14);">
+            <span style="font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 38px; color: #463730;">July 20 – 25</span>
+          </div>
+          <div style="padding: 16px 26px 22px; font-size: 15.5px; color: #6B564A; font-weight: 600;">Same summer magic, two weeks later, perfect around family trips.</div>
+        </div>
+      </div>
+
+      <div data-reveal="up" data-reveal-delay="120" style="opacity: 0; background: #FFFFFF; border: 1px solid rgba(70,55,48,.1); border-radius: 26px; box-shadow: 0 14px 36px rgba(70,55,48,.1); overflow: hidden;">
+        <div style="display: grid; grid-template-columns: 1fr 1fr 1fr;">
+          <div style="padding: 30px 28px; display: flex; flex-direction: column; gap: 10px; border-right: 2px dashed rgba(70,55,48,.12); transition: background .35s ease;" style-hover="background: rgba(223,163,47,.08);">
+            <span style="display: flex; align-items: center; gap: 10px; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 19px;"><span style="width: 13px; height: 13px; background: #DFA32F; border-radius: 60% 40% 55% 45% / 50% 60% 40% 50%; display: inline-block;"></span>Morning Batch</span>
+            <span style="font-weight: 700; color: #6B564A; font-size: 16px;">10:00 AM – 1:00 PM</span>
+            <span style="font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 34px; color: #463730;">$99<span style="font-size: 16px; font-weight: 700; color: #9B8574;"> / week</span></span>
+          </div>
+          <div style="padding: 30px 28px; display: flex; flex-direction: column; gap: 10px; border-right: 2px dashed rgba(70,55,48,.12); transition: background .35s ease;" style-hover="background: rgba(86,137,127,.07);">
+            <span style="display: flex; align-items: center; gap: 10px; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 19px;"><span style="width: 13px; height: 13px; background: #56897F; border-radius: 45% 55% 40% 60% / 60% 45% 55% 40%; display: inline-block;"></span>Afternoon Batch</span>
+            <span style="font-weight: 700; color: #6B564A; font-size: 16px;">2:00 PM – 5:00 PM</span>
+            <span style="font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 34px; color: #463730;">$99<span style="font-size: 16px; font-weight: 700; color: #9B8574;"> / week</span></span>
+          </div>
+          <div style="padding: 30px 28px; display: flex; flex-direction: column; gap: 10px; position: relative; background: linear-gradient(160deg, rgba(201,93,56,.08), rgba(201,123,110,.05)); transition: background .35s ease;" style-hover="background: rgba(201,93,56,.13);">
+            <span style="position: absolute; top: 14px; right: 16px; background: #C95D38; color: #FAF1E6; font-family: 'Caveat', cursive; font-weight: 700; font-size: 17px; padding: 2px 13px 4px; border-radius: 999px; transform: rotate(2deg);">best value!</span>
+            <span style="display: flex; align-items: center; gap: 10px; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 19px;"><span style="width: 13px; height: 13px; background: #C95D38; border-radius: 55% 45% 60% 40% / 45% 55% 45% 55%; display: inline-block;"></span>Full Day Camp</span>
+            <span style="font-weight: 700; color: #6B564A; font-size: 16px;">10:00 AM – 5:00 PM</span>
+            <span style="font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 34px; color: #C95D38;">$149<span style="font-size: 16px; font-weight: 700; color: #9B8574;"> / week</span></span>
+          </div>
+        </div>
+        <div style="border-top: 1px solid rgba(70,55,48,.1); background: #FAF1E6; padding: 20px 28px; display: flex; align-items: center; gap: 20px; flex-wrap: wrap; justify-content: space-between;">
+          <span style="font-weight: 700; font-size: 16px; color: #6B564A; display: flex; align-items: center; gap: 10px;"><span style="width: 9px; height: 9px; border-radius: 50%; background: #C95D38; display: inline-block; animation: pulseDot 2.2s ease-in-out infinite;"></span>Limited spots, we respond to every enquiry within 24 hours</span>
+          <a href="#contact" data-action="pick-summer" style="font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 18px; color: #FAF1E6; background: #C95D38; text-decoration: none; padding: 13px 30px 14px; border-radius: 999px; box-shadow: 0 10px 24px rgba(201,93,56,.35); transition: all .35s cubic-bezier(.22,1,.36,1);" style-hover="transform: translateY(-3px) scale(1.02); box-shadow: 0 16px 32px rgba(201,93,56,.45); background: #D96A44;" style-active="transform: translateY(1px) scale(.99);">Save my child's spot</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ AFTER SCHOOL ============ -->
+  <section id="after-school" data-screen-label="After School" style="scroll-margin-top: 90px; padding: 90px 0; position: relative; overflow: clip;">
+    <div style="position: absolute; bottom: -140px; right: -160px; width: 520px; height: 520px; border-radius: 52% 48% 45% 55% / 48% 54% 46% 52%; background: radial-gradient(circle at 50% 50%, rgba(86,137,127,.14), rgba(86,137,127,0) 70%); filter: blur(8px); pointer-events: none;"></div>
+    <div style="max-width: 1180px; margin: 0 auto; padding: 0 32px; display: grid; grid-template-columns: .9fr 1.1fr; gap: 64px; align-items: center; position: relative;">
+      <div data-reveal="left" style="opacity: 0; position: relative;">
+        <div style="background: #FFFFFF; border: 1px solid rgba(70,55,48,.1); border-radius: 26px; box-shadow: 0 14px 36px rgba(70,55,48,.1); padding: 34px 32px; display: flex; flex-direction: column; gap: 22px;">
+          <span style="font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 24px; color: #463730;">A typical afternoon</span>
+          <div style="display: flex; flex-direction: column;">
+            <div style="display: flex; gap: 16px; align-items: flex-start; padding: 12px 0; border-bottom: 2px dashed rgba(70,55,48,.12);">
+              <span style="font-family: 'Baloo 2', sans-serif; font-weight: 700; color: #43756C; min-width: 76px;">3:15 PM</span><span style="font-weight: 600; color: #6B564A;">School pick-up, safe, reliable, on time</span>
+            </div>
+            <div style="display: flex; gap: 16px; align-items: flex-start; padding: 12px 0; border-bottom: 2px dashed rgba(70,55,48,.12);">
+              <span style="font-family: 'Baloo 2', sans-serif; font-weight: 700; color: #B98322; min-width: 76px;">3:45 PM</span><span style="font-weight: 600; color: #6B564A;">Healthy snacks and wind-down time</span>
+            </div>
+            <div style="display: flex; gap: 16px; align-items: flex-start; padding: 12px 0; border-bottom: 2px dashed rgba(70,55,48,.12);">
+              <span style="font-family: 'Baloo 2', sans-serif; font-weight: 700; color: #B05F51; min-width: 76px;">4:15 PM</span><span style="font-weight: 600; color: #6B564A;">Art, craft, storytelling or sensory play</span>
+            </div>
+            <div style="display: flex; gap: 16px; align-items: flex-start; padding: 12px 0;">
+              <span style="font-family: 'Baloo 2', sans-serif; font-weight: 700; color: #C95D38; min-width: 76px;">5:30 PM</span><span style="font-weight: 600; color: #6B564A;">Show-and-tell of the day's creations</span>
+            </div>
+          </div>
+        </div>
+        <span style="position: absolute; top: -20px; left: 26px; background: #56897F; color: #FAF1E6; font-family: 'Caveat', cursive; font-weight: 700; font-size: 20px; padding: 4px 18px 6px; border-radius: 999px; box-shadow: 0 8px 18px rgba(86,137,127,.3); transform: rotate(-3deg);">home-based · warm · small group</span>
+      </div>
+      <div data-reveal="right" style="opacity: 0; display: flex; flex-direction: column; gap: 20px; align-items: flex-start;">
+        <span style="font-family: 'Caveat', cursive; font-weight: 600; font-size: 26px; color: #43756C; transform: rotate(-1.5deg);">after school care &amp; creative learning</span>
+        <h2 style="font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: clamp(32px, 3.2vw, 42px); margin: 0; line-height: 1.12; color: #463730;">After-school care that feels like coming home</h2>
+        <p style="margin: 0; font-size: 17.5px; line-height: 1.7; color: #6B564A; text-wrap: pretty;">Play Date is a home-based daycare offering a safe, nurturing environment after school, with pick-ups included. We go beyond traditional childcare: every day weaves in art, craft, sensory play, storytelling and recycled art projects.</p>
+        <p style="margin: 0; font-size: 17.5px; line-height: 1.7; color: #6B564A; text-wrap: pretty;">We believe every child is creative. Activities are designed around each child's age, needs and interests, so they explore freely, build new skills and genuinely enjoy their after-school hours.</p>
+        <div style="display: flex; align-items: center; gap: 14px; background: linear-gradient(135deg, rgba(86,137,127,.14), rgba(223,163,47,.1)); border: 1px solid rgba(86,137,127,.3); border-radius: 18px; padding: 14px 20px;">
+          <span style="width: 11px; height: 11px; min-width: 11px; background: #56897F; border-radius: 60% 40% 55% 45% / 50% 60% 40% 50%; animation: pulseDot 2.4s ease-in-out infinite;"></span>
+          <span style="font-weight: 800; font-size: 16px; color: #3D685F;">Now accepting September registrations, limited spots available!</span>
+        </div>
+        <a href="#contact" data-action="pick-after-school" style="font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 17px; color: #FAF1E6; background: #56897F; text-decoration: none; padding: 13px 26px 14px; border-radius: 999px; box-shadow: 0 10px 22px rgba(86,137,127,.32); transition: all .35s cubic-bezier(.22,1,.36,1); margin-top: 4px;" style-hover="transform: translateY(-3px) scale(1.02); box-shadow: 0 16px 30px rgba(86,137,127,.42); background: #618F85;" style-active="transform: translateY(1px);">Reserve a September spot</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MOMENTS ============ -->
+  <section data-screen-label="Moments" style="padding: 100px 0 90px; position: relative; overflow: clip;">
+    <div style="position: absolute; top: 60px; left: -140px; width: 460px; height: 460px; border-radius: 47% 53% 58% 42% / 52% 44% 56% 48%; background: radial-gradient(circle at 50% 50%, rgba(201,123,110,.13), rgba(201,123,110,0) 70%); filter: blur(8px); pointer-events: none;"></div>
+    <div style="max-width: 1180px; margin: 0 auto; padding: 0 32px; position: relative;">
+      <div data-reveal="up" style="opacity: 0; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; margin-bottom: 54px;">
+        <span style="font-family: 'Caveat', cursive; font-weight: 600; font-size: 26px; color: #B05F51; transform: rotate(-1.5deg);">from our playdates</span>
+        <h2 style="font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: clamp(34px, 3.4vw, 46px); margin: 0; color: #463730;">Little hands, big masterpieces</h2>
+        <p style="margin: 0; font-size: 17px; color: #6B564A;">Drop your favourite photos from our sessions right into the frames below.</p>
+      </div>
+      <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 34px; align-items: start;">
+        <div data-reveal="up" data-reveal-delay="0" style="opacity: 0; position: relative; transform: rotate(-2.4deg); background: #FFFFFF; border: 1px solid rgba(70,55,48,.12); border-radius: 14px; padding: 14px 14px 16px; box-shadow: 0 14px 30px rgba(70,55,48,.14); transition: transform .45s cubic-bezier(.22,1,.36,1), box-shadow .45s ease;" style-hover="transform: rotate(0deg) scale(1.04); box-shadow: 0 24px 48px rgba(70,55,48,.2);">
+          <span style="position: absolute; top: -12px; left: 50%; transform: translateX(-50%) rotate(-4deg); width: 88px; height: 26px; background: rgba(223,163,47,.5); border-radius: 3px; z-index: 2;"></span>
+          <div class="photo-slot" data-slot="moment-1" style="width: 100%; height: 280px; border-radius: 8px;"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span>Drop a session photo</span></div>
+          <div style="font-family: 'Caveat', cursive; font-weight: 600; font-size: 22px; text-align: center; padding-top: 10px; color: #6B564A;">paint-everywhere day</div>
+        </div>
+        <div data-reveal="up" data-reveal-delay="130" style="opacity: 0; position: relative; transform: rotate(1.8deg) translateY(18px); background: #FFFFFF; border: 1px solid rgba(70,55,48,.12); border-radius: 14px; padding: 14px 14px 16px; box-shadow: 0 14px 30px rgba(70,55,48,.14); transition: transform .45s cubic-bezier(.22,1,.36,1), box-shadow .45s ease;" style-hover="transform: rotate(0deg) translateY(14px) scale(1.04); box-shadow: 0 24px 48px rgba(70,55,48,.2);">
+          <span style="position: absolute; top: -12px; left: 50%; transform: translateX(-50%) rotate(3deg); width: 88px; height: 26px; background: rgba(86,137,127,.4); border-radius: 3px; z-index: 2;"></span>
+          <div class="photo-slot" data-slot="moment-2" style="width: 100%; height: 280px; border-radius: 8px;"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span>Drop a craft close-up</span></div>
+          <div style="font-family: 'Caveat', cursive; font-weight: 600; font-size: 22px; text-align: center; padding-top: 10px; color: #6B564A;">tiny crafts, huge pride</div>
+        </div>
+        <div data-reveal="up" data-reveal-delay="260" style="opacity: 0; position: relative; transform: rotate(-1.4deg); background: #FFFFFF; border: 1px solid rgba(70,55,48,.12); border-radius: 14px; padding: 14px 14px 16px; box-shadow: 0 14px 30px rgba(70,55,48,.14); transition: transform .45s cubic-bezier(.22,1,.36,1), box-shadow .45s ease;" style-hover="transform: rotate(0deg) scale(1.04); box-shadow: 0 24px 48px rgba(70,55,48,.2);">
+          <span style="position: absolute; top: -12px; left: 50%; transform: translateX(-50%) rotate(-2deg); width: 88px; height: 26px; background: rgba(201,123,110,.45); border-radius: 3px; z-index: 2;"></span>
+          <div class="photo-slot" data-slot="moment-3" style="width: 100%; height: 280px; border-radius: 8px;"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span>Drop a happy artist</span></div>
+          <div style="font-family: 'Caveat', cursive; font-weight: 600; font-size: 22px; text-align: center; padding-top: 10px; color: #6B564A;">gallery-wall ready</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" data-screen-label="Contact" style="scroll-margin-top: 90px; padding: 40px 0 100px;">
+    <div style="max-width: 1180px; margin: 0 auto; padding: 0 32px;">
+      <div style="background: linear-gradient(170deg, #F4E4D3, #F0DCCB); border-radius: 36px; padding: 70px 60px; position: relative; overflow: clip;">
+        <div style="position: absolute; top: -120px; right: -120px; width: 420px; height: 420px; border-radius: 47% 53% 58% 42% / 52% 44% 56% 48%; background: radial-gradient(circle at 50% 50%, rgba(201,93,56,.13), rgba(201,93,56,0) 70%); filter: blur(8px); pointer-events: none;"></div>
+
+        <div data-reveal="up" style="opacity: 0; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; margin-bottom: 50px; position: relative;">
+          <span style="font-family: 'Caveat', cursive; font-weight: 600; font-size: 26px; color: #C95D38; transform: rotate(-1.5deg);">reach us</span>
+          <h2 style="font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: clamp(34px, 3.4vw, 46px); margin: 0; color: #463730;">Curious? Go ahead and ask</h2>
+          <p style="margin: 0; font-size: 17px; color: #6B564A;">We respond to all enquiries within 24 hours.</p>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1.15fr .85fr; gap: 30px; align-items: start; position: relative;">
+
+          <div data-reveal="left" style="opacity: 0; background: #FFFFFF; border: 1px solid rgba(70,55,48,.08); border-radius: 26px; box-shadow: 0 16px 40px rgba(70,55,48,.12); padding: 36px;">
+            <div data-panel="sent" style="display: none;">
+              <div style="display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center; padding: 30px 10px;">
+                <span style="display: inline-flex; gap: 10px;">
+                  <span style="width: 18px; height: 18px; background: #C95D38; border-radius: 60% 40% 55% 45% / 50% 60% 40% 50%;"></span>
+                  <span style="width: 18px; height: 18px; background: #DFA32F; border-radius: 45% 55% 40% 60% / 60% 45% 55% 40%;"></span>
+                  <span style="width: 18px; height: 18px; background: #56897F; border-radius: 55% 45% 60% 40% / 45% 55% 45% 55%;"></span>
+                  <span style="width: 18px; height: 18px; background: #C97B6E; border-radius: 40% 60% 50% 50% / 55% 40% 60% 45%;"></span>
+                </span>
+                <h3 style="font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 30px; margin: 0; color: #463730;">Thank you, <span data-sent-name>friend</span>!</h3>
+                <p style="margin: 0; font-size: 17px; color: #6B564A; line-height: 1.65; max-width: 44ch;">Your enquiry is ready to go. Tap the button below to send it from your email app, or call us directly and we'll chat right away.</p>
+                <div style="display: flex; gap: 14px; flex-wrap: wrap; justify-content: center;">
+                  <a href="#" data-mailto-link style="font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 17px; color: #FAF1E6; background: #C95D38; text-decoration: none; padding: 12px 28px 13px; border-radius: 999px; box-shadow: 0 10px 22px rgba(201,93,56,.35); transition: all .35s cubic-bezier(.22,1,.36,1);" style-hover="transform: translateY(-3px) scale(1.02); box-shadow: 0 16px 30px rgba(201,93,56,.45);">Send via email app</a>
+                  <a href="tel:6478715986" style="font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 17px; color: #463730; background: #FAF1E6; text-decoration: none; padding: 12px 28px 13px; border-radius: 999px; border: 1.5px solid rgba(70,55,48,.2); transition: all .35s cubic-bezier(.22,1,.36,1);" style-hover="transform: translateY(-3px); border-color: rgba(70,55,48,.4);">Call 647-871-5986</a>
+                </div>
+                <button data-action="reset-form" style="font-family: 'Nunito', sans-serif; font-weight: 800; font-size: 14px; color: #9B8574; background: none; border: none; cursor: pointer; text-decoration: underline; padding: 4px;">Send another enquiry</button>
+              </div>
+            </div>
+            <div data-panel="form">
+              <form id="enquiry-form" style="display: grid; grid-template-columns: 1fr 1fr; gap: 18px;">
+                <div style="display: flex; flex-direction: column; gap: 7px;">
+                  <label style="font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 15px;">Parent's name</label>
+                  <input id="f-name" name="name" required type="text" placeholder="Your name" style="font-family: 'Nunito', sans-serif; font-weight: 600; font-size: 16px; color: #463730; background: #FAF1E6; border: 1.5px solid rgba(70,55,48,.16); border-radius: 14px; padding: 13px 16px; outline: none; transition: all .3s ease; width: 100%; box-sizing: border-box;" style-focus="border-color: #C95D38; background: #FFFFFF; box-shadow: 0 0 0 4px rgba(201,93,56,.14);">
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 7px;">
+                  <label style="font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 15px;">Email address</label>
+                  <input id="f-email" name="email" required type="email" placeholder="you@email.com" style="font-family: 'Nunito', sans-serif; font-weight: 600; font-size: 16px; color: #463730; background: #FAF1E6; border: 1.5px solid rgba(70,55,48,.16); border-radius: 14px; padding: 13px 16px; outline: none; transition: all .3s ease; width: 100%; box-sizing: border-box;" style-focus="border-color: #C95D38; background: #FFFFFF; box-shadow: 0 0 0 4px rgba(201,93,56,.14);">
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 7px;">
+                  <label style="font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 15px;">Phone number</label>
+                  <input id="f-phone" name="phone" type="tel" placeholder="(___) ___-____" style="font-family: 'Nunito', sans-serif; font-weight: 600; font-size: 16px; color: #463730; background: #FAF1E6; border: 1.5px solid rgba(70,55,48,.16); border-radius: 14px; padding: 13px 16px; outline: none; transition: all .3s ease; width: 100%; box-sizing: border-box;" style-focus="border-color: #C95D38; background: #FFFFFF; box-shadow: 0 0 0 4px rgba(201,93,56,.14);">
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 7px;">
+                  <label style="font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 15px;">Child's age</label>
+                  <input id="f-age" name="age" type="text" placeholder="e.g. 6" style="font-family: 'Nunito', sans-serif; font-weight: 600; font-size: 16px; color: #463730; background: #FAF1E6; border: 1.5px solid rgba(70,55,48,.16); border-radius: 14px; padding: 13px 16px; outline: none; transition: all .3s ease; width: 100%; box-sizing: border-box;" style-focus="border-color: #C95D38; background: #FFFFFF; box-shadow: 0 0 0 4px rgba(201,93,56,.14);">
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 7px; grid-column: 1 / -1;">
+                  <label style="font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 15px;">I'm interested in</label>
+                  <select id="f-interest" name="interest" style="font-family: 'Nunito', sans-serif; font-weight: 700; font-size: 16px; color: #463730; background: #FAF1E6; border: 1.5px solid rgba(70,55,48,.16); border-radius: 14px; padding: 13px 16px; outline: none; transition: all .3s ease; width: 100%; box-sizing: border-box; cursor: pointer;" style-focus="border-color: #C95D38; background: #FFFFFF; box-shadow: 0 0 0 4px rgba(201,93,56,.14);">
+                    <option value="Summer Art Camp">Summer Art Camp (July 2026)</option>
+                    <option value="Art Camps">Art Camps (weekday / weekend)</option>
+                    <option value="After School Program">After School Program (September intake)</option>
+                    <option value="Something else">Something else</option>
+                  </select>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 7px; grid-column: 1 / -1;">
+                  <label style="font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 15px;">Your message</label>
+                  <textarea id="f-msg" name="message" rows="4" placeholder="Tell us about your little artist…" style="font-family: 'Nunito', sans-serif; font-weight: 600; font-size: 16px; color: #463730; background: #FAF1E6; border: 1.5px solid rgba(70,55,48,.16); border-radius: 14px; padding: 13px 16px; outline: none; transition: all .3s ease; width: 100%; box-sizing: border-box; resize: vertical;" style-focus="border-color: #C95D38; background: #FFFFFF; box-shadow: 0 0 0 4px rgba(201,93,56,.14);"></textarea>
+                </div>
+                <div style="grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;">
+                  <span style="font-size: 13.5px; font-weight: 700; color: #9B8574;">Your information is kept private and confidential.</span>
+                  <button type="submit" style="font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 18px; color: #FAF1E6; background: #C95D38; padding: 13px 32px 14px; border-radius: 999px; border: none; box-shadow: 0 10px 24px rgba(201,93,56,.35); cursor: pointer; transition: all .35s cubic-bezier(.22,1,.36,1);" style-hover="transform: translateY(-3px) scale(1.02); box-shadow: 0 16px 32px rgba(201,93,56,.45); background: #D96A44;" style-active="transform: translateY(1px) scale(.99);">Submit enquiry</button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <div data-reveal="right" data-reveal-delay="120" style="opacity: 0; display: flex; flex-direction: column; gap: 22px;">
+            <div style="background: #FFFFFF; border: 1px solid rgba(70,55,48,.08); border-radius: 26px; box-shadow: 0 16px 40px rgba(70,55,48,.12); padding: 30px; display: flex; flex-direction: column; gap: 18px;">
+              <div style="display: flex; align-items: center; gap: 16px;">
+                <img src="assets/founder.svg" alt="Priyanka Chhabra" style="width: 72px; height: 72px; border-radius: 50%; object-fit: cover; object-position: 50% 18%; border: 3px solid #DFA32F;">
+                <div style="display: flex; flex-direction: column; gap: 2px;">
+                  <strong style="font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 21px;">Priyanka Chhabra</strong>
+                  <span style="font-weight: 700; font-size: 14.5px; color: #9B8574;">Founder · 15+ years in education</span>
+                </div>
+              </div>
+              <div style="display: flex; flex-direction: column; gap: 12px; border-top: 2px dashed rgba(70,55,48,.14); padding-top: 18px;">
+                <a href="tel:6478715986" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #463730; font-weight: 800; font-size: 16.5px; padding: 6px 10px; margin: -6px -10px; border-radius: 12px; transition: background .25s ease;" style-hover="background: rgba(223,163,47,.12);"><span style="width: 36px; height: 36px; min-width: 36px; border-radius: 45% 55% 48% 52% / 52% 46% 54% 48%; background: rgba(223,163,47,.22); display: grid; place-items: center;"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M3.5 1.5 C 2.7 1.5, 2 2.2, 2 3 C 2 9.1, 6.9 14, 13 14 C 13.8 14, 14.5 13.3, 14.5 12.5 L 14.5 10.6 C 14.5 10.1, 14.2 9.7, 13.7 9.6 L 11.2 9 C 10.8 8.9, 10.4 9, 10.1 9.3 L 9.3 10.1 C 7.7 9.3, 6.7 8.3, 5.9 6.7 L 6.7 5.9 C 7 5.6, 7.1 5.2, 7 4.8 L 6.4 2.3 C 6.3 1.8, 5.9 1.5, 5.4 1.5 Z" fill="#B98322"></path></svg></span>647-871-5986</a>
+                <a href="#" data-email-link style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #463730; font-weight: 800; font-size: 16.5px; padding: 6px 10px; margin: -6px -10px; border-radius: 12px; transition: background .25s ease; overflow-wrap: anywhere;" style-hover="background: rgba(201,93,56,.1);"><span style="width: 36px; height: 36px; min-width: 36px; border-radius: 52% 48% 55% 45% / 46% 54% 46% 54%; background: rgba(201,93,56,.14); display: grid; place-items: center;"><svg width="16" height="16" viewBox="0 0 16 16"><rect x="1.5" y="3" width="13" height="10" rx="1.6" fill="none" stroke="#C95D38" stroke-width="1.6"></rect><path d="M2.5 4.5 L8 9 L13.5 4.5" fill="none" stroke="#C95D38" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span data-email-text>email us</span></a>
+                <span style="display: flex; align-items: center; gap: 12px; color: #463730; font-weight: 800; font-size: 16.5px; padding: 6px 10px; margin: -6px -10px;"><span style="width: 36px; height: 36px; min-width: 36px; border-radius: 48% 52% 45% 55% / 55% 48% 52% 45%; background: rgba(86,137,127,.16); display: grid; place-items: center;"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M8 1.5 C 5.2 1.5, 3 3.7, 3 6.5 C 3 10.2, 8 14.5, 8 14.5 C 8 14.5, 13 10.2, 13 6.5 C 13 3.7, 10.8 1.5, 8 1.5 Z" fill="none" stroke="#43756C" stroke-width="1.6"></path><circle cx="8" cy="6.5" r="1.8" fill="#43756C"></circle></svg></span>2232 Casselman Court, Burlington</span>
+              </div>
+            </div>
+            <a href="heart.html" style="background: linear-gradient(135deg, #C97B6E, #B05F51); border-radius: 26px; box-shadow: 0 14px 32px rgba(176,95,81,.32); padding: 26px 30px; display: flex; flex-direction: column; gap: 8px; text-decoration: none; transition: all .35s cubic-bezier(.22,1,.36,1);" style-hover="transform: translateY(-5px) rotate(-.5deg); box-shadow: 0 24px 44px rgba(176,95,81,.42);">
+              <span style="font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 22px; color: #FBF3EC;">Meet the heart behind the art ♥</span>
+              <span style="font-weight: 700; font-size: 15px; color: rgba(251,243,236,.92);">Priyanka's story, and why Play Date began →</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer data-screen-label="Footer" style="background: #3A2B23; color: #F4E4D3; padding: 56px 0 40px;">
+    <div style="max-width: 1180px; margin: 0 auto; padding: 0 32px; display: flex; flex-direction: column; gap: 36px;">
+      <div style="display: flex; align-items: center; justify-content: space-between; gap: 30px; flex-wrap: wrap;">
+        <div style="display: flex; align-items: center; gap: 14px;">
+          <img src="assets/logo.svg" alt="Play Date logo" style="width: 56px; height: 56px; object-fit: contain;">
+          <div style="display: flex; flex-direction: column;">
+            <span style="font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: 22px;">Play Date</span>
+            <span style="font-weight: 600; font-size: 14px; color: rgba(244,228,211,.65);">Where creativity meets confidence</span>
+          </div>
+        </div>
+        <nav style="display: flex; gap: 6px; flex-wrap: wrap;">
+          <a href="#playdates" style="color: rgba(244,228,211,.85); text-decoration: none; font-weight: 700; font-size: 15px; padding: 8px 14px; border-radius: 999px; transition: all .25s ease;" style-hover="background: rgba(244,228,211,.1); color: #DFA32F;">PlayDates</a>
+          <a href="#summer-camp" style="color: rgba(244,228,211,.85); text-decoration: none; font-weight: 700; font-size: 15px; padding: 8px 14px; border-radius: 999px; transition: all .25s ease;" style-hover="background: rgba(244,228,211,.1); color: #DFA32F;">Summer Camp</a>
+          <a href="#after-school" style="color: rgba(244,228,211,.85); text-decoration: none; font-weight: 700; font-size: 15px; padding: 8px 14px; border-radius: 999px; transition: all .25s ease;" style-hover="background: rgba(244,228,211,.1); color: #DFA32F;">After School</a>
+          <a href="heart.html" style="color: rgba(244,228,211,.85); text-decoration: none; font-weight: 700; font-size: 15px; padding: 8px 14px; border-radius: 999px; transition: all .25s ease;" style-hover="background: rgba(244,228,211,.1); color: #DFA32F;">Heart behind the Art</a>
+          <a href="#contact" style="color: rgba(244,228,211,.85); text-decoration: none; font-weight: 700; font-size: 15px; padding: 8px 14px; border-radius: 999px; transition: all .25s ease;" style-hover="background: rgba(244,228,211,.1); color: #DFA32F;">Contact</a>
+        </nav>
+      </div>
+      <div style="border-top: 2px dashed rgba(244,228,211,.18); padding-top: 24px; display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; font-weight: 600; font-size: 14px; color: rgba(244,228,211,.6);">
+        <span>© 2026 Play Date · Burlington, Ontario</span>
+        <span>Made with ♥ and a little bit of paint</span>
+      </div>
+    </div>
+  </footer>
+</div>
+<script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Play Date">
+  <!-- Placeholder brand mark in the Play Date palette — swap for the official logo. -->
+  <circle cx="22" cy="30" r="5" fill="#C95D38" opacity=".5"/>
+  <circle cx="100" cy="40" r="4.5" fill="#DFA32F" opacity=".55"/>
+  <circle cx="26" cy="96" r="4" fill="#56897F" opacity=".5"/>
+  <circle cx="98" cy="94" r="5" fill="#C97B6E" opacity=".5"/>
+  <!-- house -->
+  <rect x="30" y="54" width="60" height="50" rx="8" fill="#DFA32F"/>
+  <path d="M25 58 L60 26 L95 58 Z" fill="#C95D38"/>
+  <circle cx="60" cy="24" r="4.5" fill="#56897F"/>
+  <rect x="52" y="76" width="16" height="28" rx="4" fill="#FAF1E6"/>
+  <circle cx="42" cy="69" r="5" fill="#56897F"/>
+  <circle cx="78" cy="69" r="5" fill="#C97B6E"/>
+</svg>

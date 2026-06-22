@@ -1,0 +1,101 @@
+/* Play Date — global base styles + keyframes (lifted from the design source). */
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #FAF1E6; }
+::selection { background: rgba(223, 163, 47, .45); color: #463730; }
+input::placeholder, textarea::placeholder { color: #BCA28F; opacity: 1; }
+
+@keyframes popRise {
+  from { opacity: 0; transform: translateY(26px); filter: blur(6px); }
+  to   { opacity: 1; transform: none; filter: blur(0); }
+}
+@keyframes popRiseTilt {
+  from { opacity: 0; transform: rotate(-2.5deg) translateY(34px) scale(.96); filter: blur(6px); }
+  to   { opacity: 1; transform: rotate(-2.5deg); filter: blur(0); }
+}
+@keyframes bob {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50%      { transform: translateY(-12px) rotate(2deg); }
+}
+@keyframes bobAlt {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50%      { transform: translateY(10px) rotate(-3deg); }
+}
+@keyframes spinSlow { to { transform: rotate(360deg); } }
+@keyframes marquee { to { transform: translateX(-50%); } }
+@keyframes drawIn { to { stroke-dashoffset: 0; } }
+@keyframes wiggle {
+  0%, 100% { transform: rotate(-2deg); }
+  50%      { transform: rotate(2.5deg); }
+}
+@keyframes pulseDot {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50%      { transform: scale(1.5); opacity: .55; }
+}
+@keyframes blobDrift {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50%      { transform: translate(24px, -18px) scale(1.06); }
+}
+@keyframes blobDrift2 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50%      { transform: translate(-20px, 16px) scale(.95); }
+}
+@keyframes flutter {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  25%      { transform: translate(6px, -8px) rotate(4deg); }
+  50%      { transform: translate(12px, -2px) rotate(-2deg); }
+  75%      { transform: translate(5px, -10px) rotate(3deg); }
+}
+
+/* On-brand placeholder for the "Moments" photo frames (swap for real photos). */
+.photo-slot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-align: center;
+  padding: 16px;
+  box-sizing: border-box;
+  color: #B0876A;
+  font-weight: 700;
+  font-size: 14px;
+  background:
+    repeating-linear-gradient(45deg, rgba(255, 255, 255, .35) 0 12px, rgba(255, 255, 255, 0) 12px 24px),
+    linear-gradient(135deg, rgba(223, 163, 47, .20), rgba(201, 123, 110, .16));
+  border: 1.5px dashed rgba(176, 95, 81, .35);
+}
+
+/* ---- Mobile / tablet ----------------------------------------------------
+   The design source uses fixed multi-column grids with no breakpoints, so it
+   only lays out correctly at desktop width. These overrides stack the columns
+   and simplify the header below 768px. They use !important to win over the
+   inline grid/padding declarations carried over from the design. */
+@media (max-width: 768px) {
+  /* every multi-column section collapses to a single column */
+  [style*="grid-template-columns"] { grid-template-columns: 1fr !important; }
+  /* trim the generous 32px side gutters on the centered wrappers */
+  [style*="1180px"] { padding-left: 20px !important; padding-right: 20px !important; }
+  [style*="max-width: 820px"], [style*="max-width: 880px"] {
+    padding-left: 20px !important; padding-right: 20px !important;
+  }
+  /* the contact panel's big inner padding is too much on a phone */
+  [style*="padding: 70px 60px"] { padding: 36px 22px !important; }
+  /* header: hide the inline nav (footer carries the links); keep logo + CTA */
+  header nav { display: none !important; }
+  header > div { flex-wrap: wrap !important; gap: 14px !important; justify-content: space-between !important; }
+}
+@media (max-width: 420px) {
+  /* shrink the header CTA so logo + button fit one line on small phones */
+  header a[href*="contact"][style*="background: #C95D38"] {
+    font-size: 13px !important; padding: 9px 14px 10px !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: .001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .001ms !important;
+  }
+}
