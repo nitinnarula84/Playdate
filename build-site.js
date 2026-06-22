@@ -56,8 +56,10 @@ function transform(inner) {
     // cross-page links
     .replace(/Heart%20behind%20the%20Art\.dc\.html/g, 'heart.html')
     .replace(/Playdate%20Home\.dc\.html/g, 'index.html')
-    // real asset filenames (placeholders for now)
-    .replace(/assets\/logo\.png/g, 'assets/logo.svg')
+    // logo: full lockup in the hero (the big 400px one), house-only mark elsewhere
+    .replace(/assets\/logo\.png(" alt="[^"]*" style="width: 400px)/g, 'assets/logo-hero.webp$1')
+    .replace(/assets\/logo\.png/g, 'assets/logo-mark.png')
+    // founder photo still a placeholder until the real photo is supplied
     .replace(/assets\/priyanka\.png/g, 'assets/founder.svg')
     // house style: no em dashes in prose (en dashes in date/time ranges stay)
     .replace(/ — /g, ', ');
@@ -72,10 +74,12 @@ function head(title, description) {
 <title>${title}</title>
 <meta name="description" content="${description}">
 <meta name="theme-color" content="#FAF1E6">
-<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+<link rel="icon" type="image/png" href="assets/favicon.png">
 <meta property="og:title" content="${title}">
 <meta property="og:description" content="${description}">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://playdate-burlington.vercel.app/assets/logo.png">
+<meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
